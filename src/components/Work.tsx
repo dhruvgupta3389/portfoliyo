@@ -81,6 +81,14 @@ const projects: Project[] = [
     link: "https://github.com/dhruvgupta3389/scaner",
     badge: "Private",
   },
+  {
+    title: "Monopoly Deal Online",
+    category: "Real-Time Multiplayer Card & Board Games",
+    tools: "React · TypeScript · Socket.IO · Express · Prisma · Tailwind CSS",
+    image: "/images/proj-monopolydeal.jpg",
+    link: "https://monopoly-deal-1huk.onrender.com/",
+    badge: "Live",
+  },
 ];
 
 const Work = () => {
